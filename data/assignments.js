@@ -379,8 +379,8 @@ assignments = {
       "title": "Lab 4.2 Design Document",
       "course": "CSE M 552 / CSE 452 - 26au",
       "dueDate": "2026-11-30T23:59:00-08:00",
-      "link": "https://www.gradescope.com/courses/1418158",
-      "submitted": false
+      "link": "https://www.gradescope.com/courses/1418158/assignments/9057317/submissions/452437561",
+      "submitted": true
     },
     {
       "title": "Lab 3 Design Document Revision (W credit only)",
@@ -393,8 +393,8 @@ assignments = {
       "title": "Problem Set 6a (Individual): Sharding and Caching",
       "course": "CSE M 552 / CSE 452 - 26au",
       "dueDate": "2026-12-02T23:59:00-08:00",
-      "link": "https://www.gradescope.com/courses/1418158/assignments/9057325/submissions/new",
-      "submitted": false
+      "link": "https://www.gradescope.com/courses/1418158/assignments/9057325/submissions/452484444",
+      "submitted": true
     },
     {
       "title": "Problem set 6b (individual): Distributed Transactions",
