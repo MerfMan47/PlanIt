@@ -365,8 +365,8 @@ assignments = {
       "title": "Lab 4 Part 1",
       "course": "CSE M 552 / CSE 452 - 26au",
       "dueDate": "2026-12-02T23:59:00-08:00",
-      "link": "https://www.gradescope.com/courses/1418158",
-      "submitted": false
+      "link": "https://www.gradescope.com/courses/1418158/assignments/9057312/submissions/452803998",
+      "submitted": true
     },
     {
       "title": "Lab 4 Part 2",
