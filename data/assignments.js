@@ -265,7 +265,7 @@ assignments = {
       "title": "HW 4",
       "course": "CSE 461",
       "dueDate": "2026-12-01T23:59:00-08:00",
-      "link": "https://www.gradescope.com/courses/1419304/assignments/9112591/submissions/new",
+      "link": "https://www.gradescope.com/courses/1419304",
       "submitted": false
     },
     {
