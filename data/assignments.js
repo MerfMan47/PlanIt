@@ -274,6 +274,27 @@ assignments = {
       "dueDate": "2026-12-10T23:59:00-08:00",
       "link": "https://www.gradescope.com/courses/1419304",
       "submitted": false
+    },
+    {
+      "title": "Section AA Week 8",
+      "course": "CSE 461",
+      "dueDate": "2026-12-03T14:20:00-08:00",
+      "link": "https://www.gradescope.com/courses/1419304",
+      "submitted": false
+    },
+    {
+      "title": "Section AB Week 9",
+      "course": "CSE 461",
+      "dueDate": "2026-12-03T16:00:00-08:00",
+      "link": "https://www.gradescope.com/courses/1419304",
+      "submitted": false
+    },
+    {
+      "title": "Section AC Week 8",
+      "course": "CSE 461",
+      "dueDate": "2026-12-03T16:20:00-08:00",
+      "link": "https://www.gradescope.com/courses/1419304",
+      "submitted": false
     }
   ],
   "CSE M 552 / CSE 452 - 26au": [
@@ -371,7 +392,7 @@ assignments = {
     {
       "title": "Lab 4 Part 2",
       "course": "CSE M 552 / CSE 452 - 26au",
-      "dueDate": "2025-12-05T23:59:00-08:00",
+      "dueDate": "2026-12-11T23:59:00-08:00",
       "link": "https://www.gradescope.com/courses/1418158",
       "submitted": false
     },
