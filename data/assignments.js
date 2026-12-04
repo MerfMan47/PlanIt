@@ -295,6 +295,13 @@ assignments = {
       "dueDate": "2026-12-03T16:20:00-08:00",
       "link": "https://www.gradescope.com/courses/1419304",
       "submitted": false
+    },
+    {
+      "title": "HW 5",
+      "course": "CSE 461",
+      "dueDate": "2026-12-11T23:59:00-08:00",
+      "link": "https://www.gradescope.com/courses/1419304/assignments/9159803/submissions/new",
+      "submitted": false
     }
   ],
   "CSE M 552 / CSE 452 - 26au": [
