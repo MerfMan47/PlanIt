@@ -39,15 +39,15 @@ assignments = {
       "title": "HW4-A",
       "course": "CSE 446/546 26au",
       "dueDate": "2026-12-11T23:59:00-08:00",
-      "link": "https://www.gradescope.com/courses/1395613",
-      "submitted": false
+      "link": "https://www.gradescope.com/courses/1395613/assignments/8771246/submissions/454703392",
+      "submitted": true
     },
     {
       "title": "HW4-Code (A3 and A5)",
       "course": "CSE 446/546 26au",
       "dueDate": "2026-12-11T23:59:00-08:00",
-      "link": "https://www.gradescope.com/courses/1395613",
-      "submitted": false
+      "link": "https://www.gradescope.com/courses/1395613/assignments/8771248/submissions/454703275",
+      "submitted": true
     },
     {
       "title": "HW1-Code",
@@ -74,8 +74,8 @@ assignments = {
       "title": "HW4-Code (A6)",
       "course": "CSE 446/546 26au",
       "dueDate": "2026-12-11T23:59:00-08:00",
-      "link": "https://www.gradescope.com/courses/1395613",
-      "submitted": false
+      "link": "https://www.gradescope.com/courses/1395613/assignments/8771273/submissions/454703315",
+      "submitted": true
     }
   ],
   "CSE 461": [
