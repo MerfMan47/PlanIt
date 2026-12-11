@@ -38,14 +38,14 @@ assignments = {
     {
       "title": "HW4-A",
       "course": "CSE 446/546 26au",
-      "dueDate": "2026-12-11T23:59:00-08:00",
+      "dueDate": "2026-12-13T23:59:00-08:00",
       "link": "https://www.gradescope.com/courses/1395613/assignments/8771246/submissions/454703392",
       "submitted": true
     },
     {
       "title": "HW4-Code (A3 and A5)",
       "course": "CSE 446/546 26au",
-      "dueDate": "2026-12-11T23:59:00-08:00",
+      "dueDate": "2026-12-13T23:59:00-08:00",
       "link": "https://www.gradescope.com/courses/1395613/assignments/8771248/submissions/454703275",
       "submitted": true
     },
@@ -73,7 +73,7 @@ assignments = {
     {
       "title": "HW4-Code (A6)",
       "course": "CSE 446/546 26au",
-      "dueDate": "2026-12-11T23:59:00-08:00",
+      "dueDate": "2026-12-13T23:59:00-08:00",
       "link": "https://www.gradescope.com/courses/1395613/assignments/8771273/submissions/454703315",
       "submitted": true
     }
@@ -314,6 +314,13 @@ assignments = {
       "title": "Section AB Week 10",
       "course": "CSE 461",
       "dueDate": "2026-12-10T15:30:00-08:00",
+      "link": "https://www.gradescope.com/courses/1419304",
+      "submitted": false
+    },
+    {
+      "title": "Section AC Week 10",
+      "course": "CSE 461",
+      "dueDate": "2026-12-10T16:30:00-08:00",
       "link": "https://www.gradescope.com/courses/1419304",
       "submitted": false
     }
