@@ -302,6 +302,20 @@ assignments = {
       "dueDate": "2026-12-11T23:59:00-08:00",
       "link": "https://www.gradescope.com/courses/1419304/assignments/9159803/submissions/new",
       "submitted": false
+    },
+    {
+      "title": "Section AA Week 10",
+      "course": "CSE 461",
+      "dueDate": "2026-12-10T14:20:00-08:00",
+      "link": "https://www.gradescope.com/courses/1419304",
+      "submitted": false
+    },
+    {
+      "title": "Section AB Week 10",
+      "course": "CSE 461",
+      "dueDate": "2026-12-10T15:30:00-08:00",
+      "link": "https://www.gradescope.com/courses/1419304",
+      "submitted": false
     }
   ],
   "CSE M 552 / CSE 452 - 26au": [
