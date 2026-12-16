@@ -211,6 +211,13 @@ assignments = {
       "dueDate": "2026-12-17T23:59:00-08:00",
       "link": "https://www.gradescope.com/courses/1418158/assignments/9216134/submissions/456689948",
       "submitted": true
+    },
+    {
+      "title": "Lab 4.2 Design Document Revision (W credit only)",
+      "course": "CSE M 552 / CSE 452 - 26au",
+      "dueDate": "2026-12-17T23:59:00-08:00",
+      "link": "https://www.gradescope.com/courses/1418158",
+      "submitted": false
     }
   ]
 };
